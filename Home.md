@@ -1,0 +1,1 @@
+This wiki will be for common design elements, and that kind of thing, as the site strives for consistency.
